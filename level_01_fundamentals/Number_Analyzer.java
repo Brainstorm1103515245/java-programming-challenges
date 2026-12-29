@@ -3,6 +3,7 @@ package java_programming_challenges.level_01_fundamentals;
 import java.util.Scanner;
 
 public class Number_Analyzer {
+        public static final String BLINK = "\u001B[5m";
         public static final String GREEN = "\u001B[32m";
         public static final String RESET = "\u001B[0m";
 
@@ -42,7 +43,7 @@ public class Number_Analyzer {
 
         public static void main(String[] args) {
                 
-                System.out.println(GREEN + "/*--------- Program for checking a number if pos., neg., even, odd, prime and palindrome------*/" + RESET);
+                System.out.println(BLINK + GREEN + "/*--------- Program for checking a number if pos., neg., even, odd, prime and palindrome------*/" + RESET);
                 
 
                 long number;
